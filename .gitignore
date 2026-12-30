@@ -1,0 +1,24 @@
+node_modules/
+lib/
+dist/
+coverage/
+.turbo/
+.DS_Store
+*.log
+*.tgz
+.env
+.env.*
+
+# Local DSH profiles, notes and authentication material
+.dsh/
+.obsidian/
+.npmrc
+.credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
+/learnbranch/
+/settings.json
+/trees/
+/Vault/
